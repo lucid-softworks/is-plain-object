@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/is-plain-object",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "A type guard for ordinary and null-prototype objects.",
   "keywords": [
     "is",
